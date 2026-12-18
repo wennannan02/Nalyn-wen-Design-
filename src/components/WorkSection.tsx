@@ -20,8 +20,8 @@ const PORTFOLIO_PROJECTS: Project[] = [
   },
   {
     id: 'proj-2',
-    title: 'Archipelago Plan — Building a Social Ocean Connecting Digital Islands',
-    subtitle: 'BYD HMI Design',
+    title: 'AI-Assisted BYD Interface Design',
+    subtitle: 'BYD Smart Cockpit HMI Design Competition Entry',
     category: 'HMI & UI/UX Design',
     client: 'BYD Auto Co., Ltd.',
     year: '2026',
@@ -29,7 +29,7 @@ const PORTFOLIO_PROJECTS: Project[] = [
     deliverables: ['HMI Design Framework', 'Interactive Motion Graphics', 'Cockpit Widget Library', 'Fluid Navigation Maps'],
     color: '#2563EB', // Klein Blue
     shapeType: 'irregular',
-    imageUrl: '/src/assets/images/regenerated_image_1783591427883.png'
+    imageUrl: '/assets/aistudio/Group_2147228967_b6e7ca18.png'
   },
   {
     id: 'proj-1',
@@ -98,8 +98,8 @@ export default function WorkSection({ onProjectClick, initialIndex = 0, onIndexC
         description = '“心光同盟”是一套旨在改善儿童与社区志愿者的医疗急救响应与宣教的创新型服务设计系统。该系统融合了AIGC辅助生成的视觉物料、互动学习套件以及结构化的线下急救工作流程。';
         deliverables = ['服务设计全套工具包', 'AIGC 辅助视觉全套物料', '线下流程体验设计', '急救互动导引手册'];
       } else if (proj.id === 'proj-2') {
-        title = '群岛计划——构建连接数字岛屿的社交海洋。';
-        subtitle = '比亚迪hmi设计';
+        title = 'AI辅助比亚迪界面设计';
+        subtitle = '比亚迪智能座舱HMI设计大赛作品';
         category = 'HMI人机交互与UI/UX设计';
         client = '比亚迪汽车工业有限公司';
         description = '专为比亚迪“海洋系列”智能座舱量身定制的人机交互（HMI）设计概念提案。受“群岛”理念启发，将车载仪表盘、中控屏及智能控制组件视作漂浮于流畅社交海洋中、彼此紧密相连的数字岛屿，通过极其灵动的物理微动效和高对比度色彩建立全新的出行社交连接。';
