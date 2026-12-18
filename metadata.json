@@ -1,0 +1,6 @@
+{
+  "name": "International Design Portfolio",
+  "description": "A high-fidelity Swiss-style design portfolio featuring flat international aesthetics, kinetic typography, modular grids, and interactive geometric shape builders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
